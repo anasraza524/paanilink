@@ -1,0 +1,65 @@
+[
+ {
+  "id": 1,
+  "plate": "LEA-4501",
+  "size": 1000,
+  "hydrantId": 1,
+  "status": "Available"
+ },
+ {
+  "id": 2,
+  "plate": "LEA-4502",
+  "size": 3000,
+  "hydrantId": 1,
+  "status": "Available"
+ },
+ {
+  "id": 3,
+  "plate": "LEB-7710",
+  "size": 6000,
+  "hydrantId": 1,
+  "status": "Available"
+ },
+ {
+  "id": 4,
+  "plate": "KHI-2201",
+  "size": 3000,
+  "hydrantId": 2,
+  "status": "Available"
+ },
+ {
+  "id": 5,
+  "plate": "KHI-2202",
+  "size": 6000,
+  "hydrantId": 2,
+  "status": "Available"
+ },
+ {
+  "id": 6,
+  "plate": "KHI-2203",
+  "size": 1000,
+  "hydrantId": 2,
+  "status": "Unavailable"
+ },
+ {
+  "id": 7,
+  "plate": "LEC-9001",
+  "size": 3000,
+  "hydrantId": 3,
+  "status": "Available"
+ },
+ {
+  "id": 8,
+  "plate": "LEC-9002",
+  "size": 6000,
+  "hydrantId": 3,
+  "status": "Available"
+ },
+ {
+  "id": 9,
+  "plate": "LEC-9003",
+  "size": 1000,
+  "hydrantId": 3,
+  "status": "Available"
+ }
+]

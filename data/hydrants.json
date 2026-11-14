@@ -1,0 +1,36 @@
+[
+ {
+  "id": 1,
+  "name": "Gulshan Main Hydrant",
+  "zoneIds": [
+   1
+  ],
+  "quota": 60000,
+  "open": "06:00",
+  "close": "20:00",
+  "status": "Active"
+ },
+ {
+  "id": 2,
+  "name": "Korangi Central Hydrant",
+  "zoneIds": [
+   1,
+   2
+  ],
+  "quota": 80000,
+  "open": "06:00",
+  "close": "22:00",
+  "status": "Active"
+ },
+ {
+  "id": 3,
+  "name": "Korangi East Hydrant",
+  "zoneIds": [
+   2
+  ],
+  "quota": 50000,
+  "open": "07:00",
+  "close": "19:00",
+  "status": "Active"
+ }
+]

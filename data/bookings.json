@@ -1,0 +1,370 @@
+[
+ {
+  "id": "BK-1001",
+  "customerId": 1,
+  "zoneId": 1,
+  "hydrantId": 1,
+  "type": "commercial",
+  "size": 3000,
+  "dayOffset": -2,
+  "slot": "08:00",
+  "address": "House 12, Block A, Gulshan",
+  "notes": "",
+  "amount": 3800,
+  "payment": "Paid",
+  "status": "Confirmed",
+  "priority": false,
+  "tankerId": 2,
+  "driverId": 10,
+  "createdAt": "2026-11-10 09:00",
+  "history": [
+   {
+    "status": "Approved",
+    "at": "2026-11-10 10:00",
+    "by": "System",
+    "note": "Commercial booking auto-approved"
+   },
+   {
+    "status": "Assigned",
+    "at": "2026-11-11 11:00",
+    "by": "Farhan Ali",
+    "note": "Tanker LEA-4502, driver Kamran Baig"
+   },
+   {
+    "status": "Delivered",
+    "at": "2026-11-12 12:00",
+    "by": "Kamran Baig",
+    "note": ""
+   },
+   {
+    "status": "Confirmed",
+    "at": "2026-11-13 13:00",
+    "by": "Ayesha Khan",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "BK-1002",
+  "customerId": 1,
+  "zoneId": 1,
+  "hydrantId": 1,
+  "type": "subsidised",
+  "size": 1000,
+  "dayOffset": 0,
+  "slot": "10:00",
+  "address": "House 12, Block A, Gulshan",
+  "notes": "",
+  "amount": 300,
+  "payment": "Unpaid",
+  "status": "Dispatched",
+  "priority": false,
+  "tankerId": 1,
+  "driverId": 10,
+  "createdAt": "2026-11-10 09:00",
+  "history": [
+   {
+    "status": "Pending Approval",
+    "at": "2026-11-10 10:00",
+    "by": "Ayesha Khan",
+    "note": "Subsidised request"
+   },
+   {
+    "status": "Approved",
+    "at": "2026-11-11 11:00",
+    "by": "Nadia Hussain",
+    "note": "Verified"
+   },
+   {
+    "status": "Assigned",
+    "at": "2026-11-12 12:00",
+    "by": "Farhan Ali",
+    "note": "Tanker LEA-4501, driver Kamran Baig"
+   },
+   {
+    "status": "Filled",
+    "at": "2026-11-13 13:00",
+    "by": "Farhan Ali",
+    "note": "Tanker filled"
+   },
+   {
+    "status": "Dispatched",
+    "at": "2026-11-14 14:00",
+    "by": "Farhan Ali",
+    "note": "Tanker left hydrant"
+   }
+  ]
+ },
+ {
+  "id": "BK-1003",
+  "customerId": 2,
+  "zoneId": 1,
+  "hydrantId": 1,
+  "type": "commercial",
+  "size": 6000,
+  "dayOffset": 1,
+  "slot": "12:00",
+  "address": "Flat 4, Block C, Gulshan",
+  "notes": "",
+  "amount": 7000,
+  "payment": "Unpaid",
+  "status": "Approved",
+  "priority": false,
+  "tankerId": null,
+  "driverId": null,
+  "createdAt": "2026-11-10 09:00",
+  "history": [
+   {
+    "status": "Approved",
+    "at": "2026-11-10 10:00",
+    "by": "System",
+    "note": "Commercial booking auto-approved"
+   }
+  ]
+ },
+ {
+  "id": "BK-1004",
+  "customerId": 1,
+  "zoneId": 1,
+  "hydrantId": 1,
+  "type": "subsidised",
+  "size": 3000,
+  "dayOffset": 2,
+  "slot": "08:00",
+  "address": "House 12, Block A, Gulshan",
+  "notes": "",
+  "amount": 800,
+  "payment": "Unpaid",
+  "status": "Pending Approval",
+  "priority": false,
+  "tankerId": null,
+  "driverId": null,
+  "createdAt": "2026-11-10 09:00",
+  "history": [
+   {
+    "status": "Pending Approval",
+    "at": "2026-11-10 10:00",
+    "by": "Ayesha Khan",
+    "note": "Subsidised request"
+   }
+  ]
+ },
+ {
+  "id": "BK-1005",
+  "customerId": 2,
+  "zoneId": 1,
+  "hydrantId": 2,
+  "type": "commercial",
+  "size": 3000,
+  "dayOffset": -1,
+  "slot": "10:00",
+  "address": "Flat 4, Block C, Gulshan",
+  "notes": "",
+  "amount": 3800,
+  "payment": "Unpaid",
+  "status": "Delivered",
+  "priority": false,
+  "tankerId": 4,
+  "driverId": 12,
+  "createdAt": "2026-11-10 09:00",
+  "history": [
+   {
+    "status": "Approved",
+    "at": "2026-11-10 10:00",
+    "by": "System",
+    "note": "Commercial booking auto-approved"
+   },
+   {
+    "status": "Assigned",
+    "at": "2026-11-11 11:00",
+    "by": "Sana Iqbal",
+    "note": "Tanker KHI-2201, driver Tariq Javed"
+   },
+   {
+    "status": "Delivered",
+    "at": "2026-11-12 12:00",
+    "by": "Tariq Javed",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "BK-1006",
+  "customerId": 3,
+  "zoneId": 2,
+  "hydrantId": 2,
+  "type": "subsidised",
+  "size": 6000,
+  "dayOffset": 0,
+  "slot": "08:00",
+  "address": "Plot 7, Korangi Industrial Rd",
+  "notes": "",
+  "amount": 1500,
+  "payment": "Unpaid",
+  "status": "Disputed",
+  "priority": true,
+  "tankerId": 5,
+  "driverId": 13,
+  "createdAt": "2026-11-10 09:00",
+  "history": [
+   {
+    "status": "Pending Approval",
+    "at": "2026-11-10 10:00",
+    "by": "City Care Hospital",
+    "note": ""
+   },
+   {
+    "status": "Approved",
+    "at": "2026-11-11 11:00",
+    "by": "Imran Shah",
+    "note": "Hospital verified"
+   },
+   {
+    "status": "Delivered",
+    "at": "2026-11-12 12:00",
+    "by": "Adeel Siddiqui",
+    "note": ""
+   },
+   {
+    "status": "Disputed",
+    "at": "2026-11-13 13:00",
+    "by": "City Care Hospital",
+    "note": "Short delivery"
+   }
+  ],
+  "disputeReason": "Tanker delivered only about half the water."
+ },
+ {
+  "id": "BK-1007",
+  "customerId": 4,
+  "zoneId": 2,
+  "hydrantId": 3,
+  "type": "commercial",
+  "size": 1000,
+  "dayOffset": 1,
+  "slot": "14:00",
+  "address": "Street 9, Korangi No. 5",
+  "notes": "",
+  "amount": 1500,
+  "payment": "Unpaid",
+  "status": "Assigned",
+  "priority": false,
+  "tankerId": 9,
+  "driverId": 14,
+  "createdAt": "2026-11-10 09:00",
+  "history": [
+   {
+    "status": "Approved",
+    "at": "2026-11-10 10:00",
+    "by": "System",
+    "note": "Commercial booking auto-approved"
+   },
+   {
+    "status": "Assigned",
+    "at": "2026-11-11 11:00",
+    "by": "Owais Qureshi",
+    "note": "Tanker LEC-9003, driver Zeeshan Abbas"
+   }
+  ]
+ },
+ {
+  "id": "BK-1008",
+  "customerId": 2,
+  "zoneId": 1,
+  "hydrantId": 1,
+  "type": "commercial",
+  "size": 3000,
+  "dayOffset": -3,
+  "slot": "12:00",
+  "address": "Flat 4, Block C, Gulshan",
+  "notes": "",
+  "amount": 3800,
+  "payment": "Unpaid",
+  "status": "Cancelled",
+  "priority": false,
+  "tankerId": null,
+  "driverId": null,
+  "createdAt": "2026-11-10 09:00",
+  "history": [
+   {
+    "status": "Approved",
+    "at": "2026-11-10 10:00",
+    "by": "System",
+    "note": ""
+   },
+   {
+    "status": "Cancelled",
+    "at": "2026-11-11 11:00",
+    "by": "Bilal Ahmed",
+    "note": "Customer cancelled"
+   }
+  ]
+ },
+ {
+  "id": "BK-1009",
+  "customerId": 3,
+  "zoneId": 2,
+  "hydrantId": 3,
+  "type": "subsidised",
+  "size": 3000,
+  "dayOffset": 1,
+  "slot": "10:00",
+  "address": "Plot 7, Korangi Industrial Rd",
+  "notes": "",
+  "amount": 800,
+  "payment": "Unpaid",
+  "status": "Pending Approval",
+  "priority": true,
+  "tankerId": null,
+  "driverId": null,
+  "createdAt": "2026-11-10 09:00",
+  "history": [
+   {
+    "status": "Pending Approval",
+    "at": "2026-11-10 10:00",
+    "by": "City Care Hospital",
+    "note": "Subsidised request"
+   }
+  ]
+ },
+ {
+  "id": "BK-1010",
+  "customerId": 2,
+  "zoneId": 1,
+  "hydrantId": 1,
+  "type": "commercial",
+  "size": 1000,
+  "dayOffset": 0,
+  "slot": "16:00",
+  "address": "Flat 4, Block C, Gulshan",
+  "notes": "",
+  "amount": 1500,
+  "payment": "Unpaid",
+  "status": "Failed",
+  "priority": false,
+  "tankerId": 1,
+  "driverId": 11,
+  "createdAt": "2026-11-10 09:00",
+  "history": [
+   {
+    "status": "Approved",
+    "at": "2026-11-10 10:00",
+    "by": "System",
+    "note": ""
+   },
+   {
+    "status": "Assigned",
+    "at": "2026-11-11 11:00",
+    "by": "Farhan Ali",
+    "note": "Tanker LEA-4501, driver Rashid Mehmood"
+   },
+   {
+    "status": "Failed",
+    "at": "2026-11-12 12:00",
+    "by": "Rashid Mehmood",
+    "note": "House locked"
+   }
+  ],
+  "failReason": "House locked"
+ }
+]

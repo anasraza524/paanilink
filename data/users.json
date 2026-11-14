@@ -1,0 +1,165 @@
+[
+ {
+  "id": 1,
+  "name": "Ayesha Khan",
+  "email": "ayesha@demo.pk",
+  "password": "Pass@123",
+  "role": "customer",
+  "active": true,
+  "phone": "0311-5550001",
+  "cnic": "42101-1234567-1",
+  "address": "House 12, Block A, Gulshan",
+  "zoneId": 1,
+  "subsidyStatus": "approved",
+  "subsidyCategory": "household"
+ },
+ {
+  "id": 2,
+  "name": "Bilal Ahmed",
+  "email": "bilal@demo.pk",
+  "password": "Pass@123",
+  "role": "customer",
+  "active": true,
+  "phone": "0321-5550002",
+  "cnic": "42101-7654321-3",
+  "address": "Flat 4, Block C, Gulshan",
+  "zoneId": 1,
+  "subsidyStatus": "none"
+ },
+ {
+  "id": 3,
+  "name": "City Care Hospital",
+  "email": "hospital@demo.pk",
+  "password": "Pass@123",
+  "role": "customer",
+  "active": true,
+  "phone": "0331-5550003",
+  "cnic": "42201-1111111-5",
+  "address": "Plot 7, Korangi Industrial Rd",
+  "zoneId": 2,
+  "subsidyStatus": "approved",
+  "subsidyCategory": "hospital"
+ },
+ {
+  "id": 4,
+  "name": "Hamza Raza",
+  "email": "hamza@demo.pk",
+  "password": "Pass@123",
+  "role": "customer",
+  "active": true,
+  "phone": "0341-5550004",
+  "cnic": "42201-2222222-7",
+  "address": "Street 9, Korangi No. 5",
+  "zoneId": 2,
+  "subsidyStatus": "pending"
+ },
+ {
+  "id": 5,
+  "name": "Nadia Hussain",
+  "email": "officer1@demo.pk",
+  "password": "Pass@123",
+  "role": "officer",
+  "active": true,
+  "phone": "0351-5550005",
+  "zoneId": 1
+ },
+ {
+  "id": 6,
+  "name": "Imran Shah",
+  "email": "officer2@demo.pk",
+  "password": "Pass@123",
+  "role": "officer",
+  "active": true,
+  "phone": "0361-5550006",
+  "zoneId": 2
+ },
+ {
+  "id": 7,
+  "name": "Farhan Ali",
+  "email": "operator1@demo.pk",
+  "password": "Pass@123",
+  "role": "operator",
+  "active": true,
+  "phone": "0371-5550007",
+  "hydrantId": 1
+ },
+ {
+  "id": 8,
+  "name": "Sana Iqbal",
+  "email": "operator2@demo.pk",
+  "password": "Pass@123",
+  "role": "operator",
+  "active": true,
+  "phone": "0381-5550008",
+  "hydrantId": 2
+ },
+ {
+  "id": 9,
+  "name": "Owais Qureshi",
+  "email": "operator3@demo.pk",
+  "password": "Pass@123",
+  "role": "operator",
+  "active": true,
+  "phone": "0391-5550009",
+  "hydrantId": 3
+ },
+ {
+  "id": 10,
+  "name": "Kamran Baig",
+  "email": "driver1@demo.pk",
+  "password": "Pass@123",
+  "role": "driver",
+  "active": true,
+  "phone": "0301-5550010",
+  "hydrantId": 1
+ },
+ {
+  "id": 11,
+  "name": "Rashid Mehmood",
+  "email": "driver2@demo.pk",
+  "password": "Pass@123",
+  "role": "driver",
+  "active": true,
+  "phone": "0311-5550011",
+  "hydrantId": 1
+ },
+ {
+  "id": 12,
+  "name": "Tariq Javed",
+  "email": "driver3@demo.pk",
+  "password": "Pass@123",
+  "role": "driver",
+  "active": true,
+  "phone": "0321-5550012",
+  "hydrantId": 2
+ },
+ {
+  "id": 13,
+  "name": "Adeel Siddiqui",
+  "email": "driver4@demo.pk",
+  "password": "Pass@123",
+  "role": "driver",
+  "active": true,
+  "phone": "0331-5550013",
+  "hydrantId": 2
+ },
+ {
+  "id": 14,
+  "name": "Zeeshan Abbas",
+  "email": "driver5@demo.pk",
+  "password": "Pass@123",
+  "role": "driver",
+  "active": true,
+  "phone": "0341-5550014",
+  "hydrantId": 3
+ },
+ {
+  "id": 15,
+  "name": "Admin Board",
+  "email": "admin@demo.pk",
+  "password": "Pass@123",
+  "role": "admin",
+  "active": true,
+  "phone": "0351-5550015"
+ }
+]

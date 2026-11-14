@@ -1,0 +1,38 @@
+[
+ {
+  "id": 1,
+  "customerId": 1,
+  "zoneId": 1,
+  "category": "household",
+  "proofType": "BISP / Ehsaas card",
+  "proofNo": "BISP-889123",
+  "note": "",
+  "status": "Approved",
+  "decisionNote": "Verified",
+  "createdAt": "2026-10-01 10:00"
+ },
+ {
+  "id": 2,
+  "customerId": 3,
+  "zoneId": 2,
+  "category": "hospital",
+  "proofType": "Hospital registration",
+  "proofNo": "HOSP-2201",
+  "note": "Charity hospital",
+  "status": "Approved",
+  "decisionNote": "Verified",
+  "createdAt": "2026-10-03 10:00"
+ },
+ {
+  "id": 3,
+  "customerId": 4,
+  "zoneId": 2,
+  "category": "mosque",
+  "proofType": "Mosque registration",
+  "proofNo": "MSQ-7781",
+  "note": "Community mosque, 300 worshippers",
+  "status": "Pending",
+  "decisionNote": "",
+  "createdAt": "2026-11-12 11:30"
+ }
+]
